@@ -1,0 +1,2 @@
+nextcloud/text main stable34 stable33
+nextcloud/richdocuments main stable34 stable33
